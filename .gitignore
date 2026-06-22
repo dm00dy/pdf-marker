@@ -1,0 +1,39 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Large files (testing only)
+aru-core.pdf
+aru-core_sample_*.pdf
+output/aru-core-*
+
+# Temporary
+.tmp/
+.temp/
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
